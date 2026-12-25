@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Document Generator="xlsx2xml" ProgramVersion="2026.3" DocumentType="{2B0470FD-477C-4359-9F34-EEBE36B7D340}">
+  <Properties LocNum="01-01" Description="Смета на монтаж оборудования" Object="Пример объекта"/>
+  <VidRab_Catalog>
+    <Vids_Rab Type="Виды работ 2001г">
+      <VidRab_Group ID="1" Caption="Работы"/>
+    </Vids_Rab>
+  </VidRab_Catalog>
+  <Chapters>
+    <Chapter SysID="1">
+      <Header Caption="Подготовительные работы"/>
+      <Position SysID="1" Number="1" PriceLevel="2001" Code="ФЕР2022-01-01-01-001" Caption="Разработка грунта экскаватором" Units="м3" Quantity="120.5">
+        <Quantity Fx="120.5" Result="120.5"/>
+      </Position>
+      <Position SysID="2" Number="2" PriceLevel="2001" Code="ФЕР2022-01-02-01-002" Caption="Доработка грунта вручную" Units="м3" Quantity="12">
+        <Quantity Fx="12" Result="12"/>
+      </Position>
+    </Chapter>
+    <Chapter SysID="2">
+      <Header Caption="Монтаж оборудования"/>
+      <Position SysID="3" Number="3" PriceLevel="2001" Code="ФЕРм2022-01-01-01-001" Caption="Монтаж фундаментных блоков" Units="шт" Quantity="18">
+        <Quantity Fx="18" Result="18"/>
+      </Position>
+    </Chapter>
+  </Chapters>
+</Document>
